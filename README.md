@@ -3,7 +3,7 @@
 [![Crates.io](https://img.shields.io/crates/v/drew-sim.svg)](https://crates.io/crates/drew-sim)
 [![Downloads](https://img.shields.io/crates/d/drew-sim.svg)](https://crates.io/crates/drew-sim)
 [![docs.rs](https://docs.rs/drew-sim/badge.svg)](https://docs.rs/drew-sim)
-[![License: GPL-2.0-or-later](https://img.shields.io/badge/license-GPL--2.0--or--later-blue.svg)](LICENSE)
+[![License: MIT OR Apache-2.0](https://img.shields.io/badge/License-MIT%20or%20Apache--2.0-blue.svg)](https://opensource.org/licenses/MIT)
 
 An immediate-mode 3D rendering library for [`eframe`]/[`egui`] (0.35+),
 designed for real-time telemetry visualization: drones, robots, and
@@ -13,14 +13,14 @@ orientation sensors.
 
 ```toml
 [dependencies]
-drew-sim = "0.5"
+drew-sim = "0.6"
 ```
 
 The `stl` feature (for loading `.stl` files) is enabled by default.
 To disable it:
 
 ```toml
-drew-sim = { version = "0.5", default-features = false }
+drew-sim = { version = "0.6", default-features = false }
 ```
 
 ## Mouse controls (3D rendering area)
@@ -248,8 +248,16 @@ cargo run --example orbit_viewer --release
 - [ ] Optional `glam` / `mint` features (`Quat`/`Vec3` conversions)
 - [ ] CI (fmt, clippy, tests, docs) and declared MSRV
 
-## License
+## 🛡️ License
 
-GPL-2.0-or-later; see [LICENSE](LICENSE).
+Licensed under either of:
 
-Copyright (C) 2026 Jorge Andre Castro
+    MIT license (http://opensource.org/licenses/MIT)
+
+    Apache License, Version 2.0 (http://www.apache.org/licenses/LICENSE-2.0)
+
+at your option.
+
+## 🦅 About
+
+Developed by Jorge Andre Castro.
